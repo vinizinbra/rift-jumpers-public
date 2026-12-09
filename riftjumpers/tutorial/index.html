@@ -204,8 +204,16 @@ kbd.a{background:#5fd068}kbd.x{background:#4aa3ff}kbd.y{background:#ffd23f}
 // "Back to the game" to that same play page.
 (function () {
   var m = /r=([a-z0-9]{3,12})(?:&k=([A-Za-z0-9]+))?/.exec(location.hash), ref = m && m[1], key = m && m[2];
-  if (ref && key) document.getElementById("back").href = "../play/" + ref + "/#" + key;
-  else if (document.referrer.indexOf("/riftjumpers/play/") > -1) document.getElementById("back").href = "javascript:history.back()";
+  var back = document.getElementById("back");
+  if (ref && key) back.href = "../play/" + ref + "/#" + key;
+  // The play pages open this page in a new tab: close it so the game tab (still running) comes back,
+  // instead of starting a second copy here. Browsers that refuse window.close() follow the link.
+  if ((ref && key) || document.referrer.indexOf("/riftjumpers/play/") > -1) back.addEventListener("click", function (e) {
+    if (history.length > 1) return;
+    e.preventDefault();
+    window.close();
+    setTimeout(function () { location.href = back.href; }, 300);
+  });
   function track(n, d) { d = d || {}; if (ref) d.ref = ref; try { if (window.umami) umami.track(n, d); else setTimeout(function () { if (window.umami) umami.track(n, d); }, 1500); } catch (e) {} }
   track("Tutorial open");
   var tipsSeen = false;
