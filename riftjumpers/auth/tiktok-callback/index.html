@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Conectando…</title>
+</head>
+<body>
+  <!-- Página de retorno do login do TikTok (que exige HTTPS). Só repassa ?code=...&state=... pro app local. -->
+  <p>Voltando para o app…</p>
+  <script>location.replace('http://localhost:4545/auth/tiktok/callback' + location.search);</script>
+  <noscript>Abra http://localhost:4545 e tente de novo.</noscript>
+</body>
+</html>
