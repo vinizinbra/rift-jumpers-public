@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rift Jumpers | Unity Fellowship deck</title>
+<meta name="description" content="Rift Jumpers pitch deck for the Unity Fellowship: a 1-4 player online co-op roguelite shooter by Pacha Games.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rift Jumpers | Unity Fellowship deck">
+<meta property="og:description" content="Survivors simplicity with Gunfire Reborn depth. Built with Unity 6.3.">
+<meta property="og:url" content="https://pachagames.com/unityfellowship/">
+<meta property="og:image" content="https://pachagames.com/riftjumpers/img/og-rift-jumpers.jpg">
+<meta property="og:image:width" content="1232">
+<meta property="og:image:height" content="706">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../riftjumpers/logos/rift-jumpers-mark.svg?v=20261105" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400..800&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+<style>
+/* Unity Fellowship deck: the Slides artifact's 11 slides, copied as they are (fixed 1920x1080 markup, scaled to the column),
+   with each slide's speaker notes under it so the deck reads on its own. Print = one slide per page (the PDF). */
+:root{--bg:#0B0618;--ink:#FBF8FD;--pink:#FD3971;--cyan:#19C8F5;--muted:#C9BBE6;--display:"Oxanium",Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.45 "Barlow Semi Condensed",Arial,sans-serif}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+h1,p{margin:0}
+.col{width:min(100%,1280px);margin:0 auto;padding:0 clamp(12px,3vw,24px)}
+.bar .col{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+.bar img{display:block;height:44px;width:auto}
+.bar nav{display:flex;gap:clamp(12px,2.4vw,24px)}
+.bar nav a{color:var(--ink);text-decoration:none;font:800 13px/1 var(--display);letter-spacing:.04em;text-transform:uppercase;padding:8px 0;white-space:nowrap}
+.bar nav a:hover{color:var(--cyan)}
+.intro{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin:clamp(18px,3vw,36px) auto clamp(16px,2.4vw,28px)}
+.eyebrow{font:800 14px/1 var(--display);letter-spacing:.08em;color:var(--cyan);text-transform:uppercase;margin-bottom:10px}
+h1{font:800 italic clamp(1.7rem,4vw,2.8rem)/1.05 var(--display);text-transform:uppercase}
+h1 span{color:var(--pink)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 18px;font:800 14px/1 var(--display);letter-spacing:.03em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:2px solid var(--ink)}
+.btn.main{background:var(--pink);border-color:var(--pink);box-shadow:4px 4px 0 #000}
+.btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn.main:hover{color:var(--ink);filter:brightness(1.08)}
+.deck{display:flex;flex-direction:column;gap:clamp(22px,3.4vw,44px);padding-bottom:40px}
+.slide-fig{margin:0}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#160c2e;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.stage{position:absolute;top:0;left:0;width:1920px;height:1080px;transform-origin:0 0}
+figcaption{display:flex;gap:14px;align-items:baseline;margin-top:12px;color:var(--muted);font-size:clamp(16px,1.6vw,19px)}
+figcaption .num{flex:none;font:800 14px/1 var(--display);color:var(--pink)}
+footer{border-top:1px solid #2a1a4f;padding:22px 0 40px;color:var(--muted);font-size:16px}
+footer a{color:var(--cyan)}
+/* Slide markup: emulate the Slides renderer (no default margins, border-box, every div a containing block). */
+.stage section{position:relative;width:1920px;height:1080px;overflow:hidden;margin:0;font-family:"Barlow Semi Condensed",Arial,sans-serif;color:#FBF8FD}
+.stage section *{box-sizing:border-box;margin:0}
+.stage section div{position:relative}
+.stage section img,.stage section video{display:block}
+.stage section a{color:inherit}
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  html,body{background:#160c2e}
+  .bar,.intro,figcaption,footer{display:none}
+  .col{width:auto;padding:0}
+  .deck{display:block;padding:0}
+  .slide-fig{break-after:page;width:1920px;height:1080px}
+  .frame{width:1920px;height:1080px;aspect-ratio:auto;box-shadow:none}
+  .stage{transform:none!important}
+}
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="ec12085d-d64f-4396-bc3d-f3ccdd5e73f3"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="col">
+    <a href="../riftjumpers/"><img src="../riftjumpers/pitch/img/logo-white.svg?v=20261105" alt="Rift Jumpers press kit" width="3058" height="839"></a>
+    <nav aria-label="Rift Jumpers"><a href="https://store.steampowered.com/app/5545250/?utm_source=pachagames&amp;utm_medium=unityfellowship" target="_blank" rel="noopener" data-umami-event="Steam wishlist" data-umami-event-page="unityfellowship-nav">Steam ↗</a><a href="../riftjumpers/">Press kit</a><a href="../">Pacha Games</a></nav>
+  </div>
+</header>
+<main class="col">
+  <div class="intro">
+    <div>
+      <p class="eyebrow">Unity Fellowship 2027 · Pitch deck</p>
+      <h1>Rift <span>Jumpers</span></h1>
+    </div>
+    <div class="btns">
+      <a class="btn main" href="rift-jumpers-unity-fellowship.pdf" download data-umami-event="Deck PDF" data-umami-event-page="unityfellowship">Download PDF ↓</a>
+      <a class="btn" href="https://store.steampowered.com/app/5545250/?utm_source=pachagames&amp;utm_medium=unityfellowship" target="_blank" rel="noopener" data-umami-event="Steam wishlist" data-umami-event-page="unityfellowship">Wishlist on Steam ↗</a>
+    </div>
+  </div>
+  <div class="deck">
+<figure class="slide-fig" id="slide-1">
+  <div class="frame"><div class="stage">
+<section id="cover" data-transition="fade" style="background:#ffffff">
+  <img src="assets/ae6e695c1397c94aa969b9566eb578cf.png" alt="Max, Brute and Pixie charging forward through pink Rift crystals, firing their weapons" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/2ba798b3a2ab95159b237a6269ef6860.svg" alt="Rift Jumpers logo" style="position:absolute; top:56px; left:112px; width:700px; height:171px; object-fit:contain">
+  <h1 style="position:absolute; top:48px; left:860px; width:960px; font-family:Oxanium, Arial, sans-serif; font-size:58px; font-weight:800; font-style:italic; line-height:1.1; color:#160c2e">Survivors simplicity<br>Gunfire Reborn depth</h1>
+  <p style="position:absolute; top:188px; left:860px; width:960px; font-family:Oxanium, Arial, sans-serif; font-size:26px; font-weight:800; line-height:1.2; white-space:nowrap; color:#5b3f8c">1–4 PLAYER ONLINE CO-OP ROGUELITE SHOOTER · PACHA GAMES</p>
+</section>
+  </div></div>
+  <figcaption><span class="num">01</span><span class="note">I’m Vinicius, from Pacha Games. Rift Jumpers is a 1–4 player online co-op roguelite shooter that combines the simplicity of survivors games with the depth of Gunfire Reborn.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-2">
+  <div class="frame"><div class="stage">
+<section id="run" data-transition="fade" style="display:flex; flex-direction:column; gap:30px; padding:204px 112px 64px; background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">THE RUN · ONLINE CO-OP</h2>
+  <div style="position:relative; display:grid; gap:24px; grid-template-columns:1fr 1fr 1fr 1fr">
+    <div style="display:flex; flex-direction:column; gap:14px; padding:18px; background:#160c2e; border:4px solid #fd3971">
+      <video class="loop" autoplay loop muted playsinline preload="auto" poster="assets/083d65374ecc1538ca9a924b164b8f08-poster.jpg" aria-label="Capy fighting a huge undead horde on the Arctic map" style="width:362px; height:340px; object-fit:fill"><source src="assets/083d65374ecc1538ca9a924b164b8f08.mp4" type="video/mp4"></video>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:50px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fd3971">SURVIVE <span style="color:#fbf8fd">~3m</span></h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; color:#fbf8fd">Hold the line.<br>The horde never stops.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; padding:18px; background:#160c2e; border:4px solid #19c8f5">
+      <video class="loop" autoplay loop muted playsinline preload="auto" poster="assets/0dc2837518713a61b6708b8dd56ca1e8-poster.jpg" aria-label="Brute, Zara and Pixie exploring the desert map past the Store truck" style="width:362px; height:340px; object-fit:fill"><source src="assets/0dc2837518713a61b6708b8dd56ca1e8.mp4" type="video/mp4"></video>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:50px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#19c8f5">BREATHE <span style="color:#fbf8fd">~1m</span></h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; color:#fbf8fd">The map opens up:<br>secrets, chests, challenges.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; padding:18px; background:#160c2e; border:4px solid #fd3971">
+      <video class="loop" autoplay loop muted playsinline preload="auto" poster="assets/e1544bdb4b991c1c7c6d7162e5a9ba96-poster.jpg" aria-label="The Store offering food, an accessory repair and weapons" style="width:362px; height:340px; object-fit:fill"><source src="assets/e1544bdb4b991c1c7c6d7162e5a9ba96.mp4" type="video/mp4"></video>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:50px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fd3971">UPGRADE</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; color:#fbf8fd">Store. Gun upgrades.<br>Tough build calls.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; padding:18px; background:#160c2e; border:4px solid #19c8f5">
+      <video class="loop" autoplay loop muted playsinline preload="auto" poster="assets/82c435b01560bdab9ab958f46aff23fc-poster.jpg" aria-label="Riff Riot boss intro, then the crew fighting him" style="width:362px; height:340px; object-fit:fill"><source src="assets/82c435b01560bdab9ab958f46aff23fc.mp4" type="video/mp4"></video>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:50px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#19c8f5">BOSS</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; color:#fbf8fd">Grab every reward first.<br>Then beat it.</p>
+    </div>
+  </div>
+  <div style="position:relative; height:70px; display:flex; flex-direction:column; align-self:stretch">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1696 110" style="position:absolute; top:0; left:0; width:1696px; height:110px"><path d="M1063 0 V 72 H 203 V 22" fill="none" stroke="#FBF8FD" stroke-width="8" stroke-linejoin="round"/><path d="M203 0 L185 26 L221 26 Z" fill="#FBF8FD"/></svg>
+    <p style="position:absolute; top:14px; left:513px; width:240px; padding:8px 0; font-family:Oxanium, Arial, sans-serif; font-size:32px; font-weight:800; font-style:italic; line-height:1; text-align:center; white-space:nowrap; color:#fbf8fd; background:#fd3971; box-shadow:5px 5px 0 #160c2e">GO AGAIN</p>
+  </div>
+  <p style="position:relative; padding:14px 24px; font-family:Oxanium, Arial, sans-serif; font-size:36px; font-weight:800; line-height:1.2; text-align:center; color:#160c2e; background:#19c8f5">~18-MINUTE RUNS · 1–4 PLAYERS ONLINE · FULLY PROCEDURAL</p>
+</section>
+  </div></div>
+  <figcaption><span class="num">02</span><span class="note">It's an online co-op survivors game, and the pace is simple: survive for three minutes, then breathe for one. The break is where the map opens up. You explore for secrets, chests and challenges that give you extra rewards and power. You hit the store, upgrade your gun, and make the tough calls on your build. Then you go again. The goal is to grab every reward you can before the boss shows up, because that's what makes you strong enough to beat it.<br><br></span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-3">
+  <div class="frame"><div class="stage">
+<section id="clip" data-transition="fade" style="background:#160C2E;color:#FBF8FD;font-family:'Barlow Semi Condensed', Arial, sans-serif;display:flex;flex-direction:column">
+<video class="trailer" controls playsinline preload="none" poster="assets/bb9ba6cd0f6af0593d3a5a460e3151e9.jpg" aria-label="Rift Jumpers pitch trailer: 4-player co-op gameplay across the worlds" style="position:absolute;left:0px;top:0px;width:1920px;height:1080px;object-fit:cover"><source src="assets/cc788948a3dd1ea8ef747b257d353596.mp4" type="video/mp4"></video>
+</section>
+  </div></div>
+  
+</figure>
+<figure class="slide-fig" id="slide-4">
+  <div class="frame"><div class="stage">
+<section id="usps" data-transition="fade" style="display:flex; flex-direction:column; padding:240px 112px 40px; background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">NOT YOUR USUAL SURVIVORS</h2>
+  <div style="position:relative; display:grid; gap:24px; grid-template-columns:1fr 1fr 1fr 1fr">
+    <div style="display:flex; flex-direction:column; gap:14px; align-items:center">
+      <div style="position:relative; width:392px; height:392px; display:flex; flex-direction:column; background:#19c8f5; border:8px solid #fbf8fd; border-radius:256px; box-shadow:10px 10px 0 #160c2e">
+        <img src="assets/5b38e18dcd51694263326dc48f36cbf6.png" alt="Zara jumping on her skateboard" style="position:absolute; top:8px; left:18px; width:340px; height:360px; object-fit:contain">
+      </div>
+      <h3 style="width:400px; padding:14px 6px; font-family:Oxanium, Arial, sans-serif; font-size:42px; font-weight:800; font-style:italic; line-height:1.05; text-align:center; color:#fbf8fd; background:#160c2e; transform:rotate(-2deg)">TOP-DOWN WITH HEIGHT</h3>
+      <div style="width:400px; display:flex; flex-direction:column; gap:2px; padding:8px 14px; background:#160c2e">
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:700; line-height:1.2; text-align:center; color:#fd3971">The map matters.</p>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; text-align:center; color:#19c8f5">Height, verticality,<br>many paths in a fight.</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; align-items:center; padding:96px 0 0">
+      <div style="position:relative; width:392px; height:392px; display:flex; flex-direction:column; background:#ff7a1a; border:8px solid #fbf8fd; border-radius:256px; box-shadow:10px 10px 0 #160c2e">
+        <img src="assets/5010b5952d467b94180b005a47ee23d9.png" alt="Max firing a pistol" style="position:absolute; top:10px; left:18px; width:340px; height:356px; object-fit:contain">
+      </div>
+      <h3 style="width:400px; padding:14px 6px; font-family:Oxanium, Arial, sans-serif; font-size:42px; font-weight:800; font-style:italic; line-height:1.05; text-align:center; color:#fbf8fd; background:#160c2e; transform:rotate(2deg)">EXPLORE THE MAP</h3>
+      <div style="width:400px; display:flex; flex-direction:column; gap:2px; padding:8px 14px; background:#160c2e">
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:700; line-height:1.2; text-align:center; color:#fd3971">Explore to get stronger.</p>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; text-align:center; color:#19c8f5">Secrets, challenges<br>and rewards.</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; align-items:center">
+      <div style="position:relative; width:392px; height:392px; display:flex; flex-direction:column; background:#fd3971; border:8px solid #fbf8fd; border-radius:256px; box-shadow:10px 10px 0 #160c2e">
+        <img src="assets/9176a34da9d85772c629ca3c59c8a192.png" alt="Pixie holding a giant skull bomb" style="position:absolute; top:6px; left:18px; width:340px; height:364px; object-fit:contain">
+      </div>
+      <h3 style="width:400px; padding:14px 6px; font-family:Oxanium, Arial, sans-serif; font-size:42px; font-weight:800; font-style:italic; line-height:1.05; text-align:center; color:#fbf8fd; background:#160c2e; transform:rotate(-2deg)">UNIQUE RUNS</h3>
+      <div style="width:400px; display:flex; flex-direction:column; gap:2px; padding:8px 14px; background:#160c2e">
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:700; line-height:1.2; text-align:center; color:#fd3971">Every run is unique.</p>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; text-align:center; color:#19c8f5">Fully procedural maps.</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; align-items:center; padding:96px 0 0">
+      <div style="position:relative; width:392px; height:392px; display:flex; flex-direction:column; background:#2e7bf0; border:8px solid #fbf8fd; border-radius:256px; box-shadow:10px 10px 0 #160c2e">
+        <img src="assets/28602843f902462d19e7af23042ac873.png" alt="Brute aiming a heavy shotgun" style="position:absolute; top:30px; left:8px; width:360px; height:310px; object-fit:contain">
+      </div>
+      <h3 style="width:400px; padding:14px 6px; font-family:Oxanium, Arial, sans-serif; font-size:42px; font-weight:800; font-style:italic; line-height:1.05; text-align:center; color:#fbf8fd; background:#160c2e; transform:rotate(2deg)">BETTER TOGETHER</h3>
+      <div style="width:400px; display:flex; flex-direction:column; gap:2px; padding:8px 14px; background:#160c2e">
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:700; line-height:1.2; text-align:center; color:#fd3971">Solo works.</p>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; text-align:center; color:#19c8f5">Way more fun with friends.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  </div></div>
+  <figcaption><span class="num">04</span><span class="note">This isn’t another survivors game, and the difference is the map. First, the map matters: it has height and verticality, so every fight has several paths. Second, it hides secrets, challenges and rewards, so exploring makes you stronger. Every run is unique because the map is fully procedural. You can play solo, but it’s much more fun with friends.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-5">
+  <div class="frame"><div class="stage">
+<section id="tech" data-transition="fade" style="background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">BUILT WITH UNITY</h2>
+  <div style="position:absolute; top:236px; left:112px; width:1680px; display:grid; gap:36px; grid-template-columns:1fr 1fr">
+    <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; color:#19c8f5">ENGINE</p>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:48px; font-weight:800; font-style:italic; line-height:1.1; color:#fbf8fd">UNITY 6.3 + URP</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.22; color:#fbf8fd">One project for PC, web and mobile</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; color:#19c8f5">ONLINE CO-OP</p>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:48px; font-weight:800; font-style:italic; line-height:1.1; color:#fbf8fd">PHOTON QUANTUM</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.22; color:#fbf8fd">Deterministic 4-player co-op, bots take over drops</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; color:#19c8f5">PLATFORMS</p>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:48px; font-weight:800; font-style:italic; line-height:1.1; color:#fbf8fd">STEAM + WEB FIRST</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.22; color:#fbf8fd">Gamepad and touch built in: console and mobile next</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; color:#19c8f5">TOOLS</p>
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:48px; font-weight:800; font-style:italic; line-height:1.1; color:#fbf8fd">CUSTOM EDITOR TOOLS</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.22; color:#fbf8fd">Balance simulator, level and boss builders</p>
+    </div>
+  </div>
+  <p style="position:absolute; top:820px; left:112px; width:1680px; padding:18px 32px; font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; font-style:italic; line-height:1.2; color:#fbf8fd; background:#fd3971; box-shadow:8px 8px 0 #160c2e; text-shadow:3px 3px 0 #160c2e">WHERE UNITY HELPS MOST: URP PERFORMANCE, CONSOLE PORTS</p>
+</section>
+  </div></div>
+  <figcaption><span class="num">05</span><span class="note">Rift Jumpers is one Unity 6.3 project with URP, running on PC, web and mobile. Online co-op runs on Photon Quantum’s deterministic netcode for up to four players, and bots take over when someone drops. Launch is Steam first, with a WebGL demo on web portals to grow wishlists. Gamepad and touch controls are already in, so console and mobile are the next step once the PC launch proves the game. To move fast solo I built my own editor tools: a balance simulator that predicts a run minute by minute, procedural level tools and boss builders. Where Unity’s experts would help most is URP performance and console ports.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-6">
+  <div class="frame"><div class="stage">
+<section id="proof" data-transition="fade" style="background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">THE PROOF SO FAR</h2>
+  <p style="position:absolute; top:384px; left:112px; width:840px; font-family:Oxanium, Arial, sans-serif; font-size:58px; font-weight:800; line-height:1.1; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">First submission.<br>Two selections.</p>
+  <div style="position:absolute; top:542px; left:112px; width:840px; height:150px; display:flex; flex-direction:row; gap:24px; align-items:center; padding:0 28px; background:#fbf8fd; border:6px solid #160c2e; box-shadow:10px 10px 0 #fd3971; transform:rotate(-1deg)">
+    <img src="assets/44491e865d67e14460d8e5e79bf19361.png" alt="DevGAMM logo" style="width:150px; height:88px; object-fit:contain">
+    <div style="display:flex; flex-direction:column; gap:2px">
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:58px; font-weight:800; font-style:italic; line-height:1.05; white-space:nowrap; color:#160c2e">GAME SHOWCASE</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.2; white-space:nowrap; color:#160c2e">Lisbon 2026: selected</p>
+    </div>
+  </div>
+  <div style="position:absolute; top:720px; left:112px; width:840px; height:150px; display:flex; flex-direction:row; gap:24px; align-items:center; padding:0 28px; background:#fbf8fd; border:6px solid #160c2e; box-shadow:10px 10px 0 #fd3971; transform:rotate(1deg)">
+    <img src="assets/44491e865d67e14460d8e5e79bf19361.png" alt="DevGAMM logo" style="width:150px; height:88px; object-fit:contain">
+    <div style="display:flex; flex-direction:column; gap:2px">
+      <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:58px; font-weight:800; font-style:italic; line-height:1.05; white-space:nowrap; color:#160c2e">PUBLIC PITCH</h3>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.2; white-space:nowrap; color:#160c2e">Lisbon 2026: 1 of 10 teams on stage</p>
+    </div>
+  </div>
+  <div style="position:absolute; top:204px; left:112px; width:840px; display:flex; flex-direction:column; gap:6px; padding:20px 32px; background:#160c2e; border:3px solid #19c8f5">
+    <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:54px; font-weight:800; font-style:italic; line-height:1.1; color:#19c8f5">3 MONTHS</h3>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; line-height:1.2; white-space:nowrap; color:#fbf8fd">First commit to playable slice, solo</p>
+  </div>
+  <img src="assets/6cca51b7cdaf7d2d120b8e44a1c48850.jpg" alt="A player holding a blue controller next to a laptop running Rift Jumpers, with a printed how-a-run-works card on the table" style="position:absolute; top:204px; left:1000px; width:808px; height:444px; border:6px solid #fbf8fd; box-shadow:10px 10px 0 #160c2e; transform:rotate(-1deg)">
+  <div style="position:absolute; top:690px; left:1000px; width:430px; display:flex; flex-direction:column; gap:6px; padding:20px 28px; background:#160c2e; border:3px solid #19c8f5">
+    <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#19c8f5">LOCAL PLAYTESTS</h3>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; line-height:1.2; white-space:nowrap; color:#fbf8fd">Strong early signal</p>
+  </div>
+  <img src="assets/b61811c50dc2a17ca7bdc48272176919.jpg" alt="Over the shoulder of a player using a blue controller while Rift Jumpers runs on a laptop" style="position:absolute; top:596px; left:1456px; width:352px; height:372px; border:6px solid #fbf8fd; box-shadow:10px 10px 0 #fd3971; transform:rotate(2deg)">
+</section>
+  </div></div>
+  <figcaption><span class="num">06</span><span class="note">Rift Jumpers is three months old. I ran the first local playtest after one month of development, and the response was strong enough that I committed to the project. DevGAMM Lisbon was the first place I submitted it, and it was selected twice: for the Game Showcase and for the Public Pitch, one of ten teams on stage.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-7">
+  <div class="frame"><div class="stage">
+<section id="market" data-transition="fade" style="background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">THE MARKET</h2>
+  <img src="assets/5010b5952d467b94180b005a47ee23d9.png" alt="Max firing a pistol" style="position:absolute; top:170px; left:1300px; width:600px; height:860px; object-fit:contain">
+  <div style="position:absolute; top:196px; left:112px; width:1180px; display:flex; flex-direction:column; gap:16px; padding:16px 32px; background:#160c2e; border:3px solid #fd3971">
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:30px; font-weight:800; line-height:1.1; text-align:right; color:#fd3971">UNITS SOLD</p>
+    <div style="display:grid; gap:28px; align-items:center; grid-template-columns:171px 1fr 300px">
+      <img src="assets/612d8918c302ba3baa7d40fd0dad481d.jpg" alt="Gunfire Reborn Steam capsule" style="width:171px; height:80px">
+      <div style="display:flex; flex-direction:column; gap:4px">
+        <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.1; color:#fbf8fd">Gunfire Reborn</h3>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.1; color:#fd3971">2021 · Our main reference</p>
+      </div>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:56px; font-weight:800; font-style:italic; line-height:1; text-align:right; color:#19c8f5">3M+</p>
+    </div>
+    <div style="display:grid; gap:28px; align-items:center; grid-template-columns:171px 1fr 300px">
+      <img src="assets/megabonk.jpg" alt="Megabonk Steam capsule" style="width:171px; height:80px">
+      <div style="display:flex; flex-direction:column; gap:4px">
+        <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.1; color:#fbf8fd">Megabonk</h3>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.1; color:#fd3971">2025 · Solo developer</p>
+      </div>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:56px; font-weight:800; font-style:italic; line-height:1; text-align:right; color:#19c8f5">1M+</p>
+    </div>
+    <div style="display:grid; gap:28px; align-items:center; grid-template-columns:171px 1fr 300px">
+      <img src="assets/16958e2900d7b7c5109dec9f36c04753.jpg" alt="The Spell Brigade Steam capsule" style="width:171px; height:80px">
+      <div style="display:flex; flex-direction:column; gap:4px">
+        <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.1; color:#fbf8fd">The Spell Brigade</h3>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.1; color:#fd3971">2024 · Closest comp: online co-op</p>
+      </div>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:56px; font-weight:800; font-style:italic; line-height:1; text-align:right; color:#19c8f5">1M+</p>
+    </div>
+    <div style="display:grid; gap:28px; align-items:center; grid-template-columns:171px 1fr 300px">
+      <img src="assets/halls-of-torment.jpg" alt="Halls of Torment Steam capsule" style="width:171px; height:80px">
+      <div style="display:flex; flex-direction:column; gap:4px">
+        <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.1; color:#fbf8fd">Halls of Torment</h3>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.1; color:#fd3971">2023</p>
+      </div>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:56px; font-weight:800; font-style:italic; line-height:1; text-align:right; color:#19c8f5">1M+</p>
+    </div>
+    <div style="display:grid; gap:28px; align-items:center; grid-template-columns:171px 1fr 300px">
+      <img src="assets/spirit-hunters.jpg" alt="Spirit Hunters: Infinite Horde Steam capsule" style="width:171px; height:80px">
+      <div style="display:flex; flex-direction:column; gap:4px">
+        <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.1; color:#fbf8fd">Spirit Hunters</h3>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.1; color:#fd3971">2023 · Small survivors-like</p>
+      </div>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:56px; font-weight:800; font-style:italic; line-height:1; text-align:right; color:#19c8f5">~80K</p>
+    </div>
+  </div>
+  <p style="position:absolute; top:892px; left:112px; width:1180px; padding:12px 24px; font-family:Oxanium, Arial, sans-serif; font-size:42px; font-weight:800; font-style:italic; line-height:1.15; white-space:nowrap; color:#fbf8fd; background:#fd3971; box-shadow:8px 8px 0 #160c2e; text-shadow:3px 3px 0 #160c2e">CROSS-PLATFORM · ROGUELITE · ONLINE CO-OP</p>
+  <p style="position:absolute; top:986px; left:112px; width:1180px; padding:8px 16px; font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:24px; line-height:1.25; color:#fbf8fd; background:#160c2e"></p>
+</section>
+  </div></div>
+  <figcaption><span class="num">07</span><span class="note">Gunfire Reborn is our main reference for Rift Jumpers, with over three million copies sold on PC. In the last three years, Megabonk, from a solo developer, sold a million in two weeks, and The Spell Brigade and Halls of Torment each passed a million. Not every game breaks out: Spirit Hunters, a small survivors-like from 2023, sits around eighty thousand copies by estimates.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-8">
+  <div class="frame"><div class="stage">
+<section id="crew" data-transition="fade" style="background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">THE CREW</h2>
+  <img src="assets/ff5649c5809e0ac0f35448d4c11b90c1.jpg" alt="Vinicius Pacha, smiling in sunglasses with a city and river behind him" style="position:absolute; top:212px; left:112px; width:380px; height:380px; background:#2a1a4f; border:6px solid #fbf8fd; box-shadow:10px 10px 0 #fd3971">
+  <div style="position:absolute; top:624px; left:112px; width:380px; display:flex; flex-direction:column; gap:6px">
+    <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:36px; font-weight:800; line-height:1.1; color:#fbf8fd">VINICIUS PACHA</h3>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.2; color:#19c8f5">Game Director</p>
+  </div>
+  <img src="assets/b7c37445243e7fc8cdbd798176626dd8.png" alt="Pacha Games logo" style="position:absolute; top:744px; left:112px; width:180px; height:190px; object-fit:contain">
+  <div style="position:absolute; top:196px; left:548px; width:1260px; display:flex; flex-direction:column; gap:16px">
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:44px; font-weight:800; line-height:1.1; color:#fbf8fd">Pacha Games is new. The experience isn’t.</p>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.2; color:#c9bbe6">Multiplayer, mobile and a jam win. <span style="color:#fd3971"><b>2026: Pacha Games, solo, building Rift Jumpers.</b></span></p>
+    <div style="display:grid; gap:20px; grid-template-columns:1fr 1fr 1fr">
+      <div style="display:flex; flex-direction:column; gap:6px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+        <img src="assets/222ab4fad9ab97a37ff3a8c689fb304f.jpg" alt="Holodrive gameplay: two players trading laser shots in a sci-fi arena" style="width:398px; height:224px">
+        <h3 style="padding:4px 14px 0; font-family:Oxanium, Arial, sans-serif; font-size:34px; font-weight:800; line-height:1.1; color:#fbf8fd">Holodrive</h3>
+        <p style="padding:0 14px 12px; font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; line-height:1.2; color:#fbf8fd">Multiplayer shooter on Steam<br>500K MAU on Unity Web Player</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:6px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+        <div style="width:398px; height:224px; display:flex; flex-direction:row; align-items:center; justify-content:center; gap:14px; background:#ffffff"><img src="assets/6a47e721ed6a7d0f64fd4e71e0dbcbd2.png" alt="Supersonic logo" style="width:150px; height:89px; object-fit:contain"><img src="assets/53a82a7ec09cc1c636f158ffadec4db0.png" alt="CrazyLabs logo" style="width:200px; height:81px; object-fit:contain"></div>
+        <h3 style="padding:4px 14px 0; font-family:Oxanium, Arial, sans-serif; font-size:34px; font-weight:800; line-height:1.1; color:#fbf8fd">Mobile games</h3>
+        <p style="padding:0 14px 12px; font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; line-height:1.2; color:#fbf8fd">Worked with Supersonic and CrazyLabs</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:6px; background:#160c2e; border:3px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+        <img src="assets/dcf0399ab3eff551adedc54212a8fbff.jpg" alt="Jelly Dash gameplay: jelly racers jumping through a neon city, with player names and race positions" style="width:398px; height:224px">
+        <h3 style="padding:4px 14px 0; font-family:Oxanium, Arial, sans-serif; font-size:34px; font-weight:800; line-height:1.1; color:#fbf8fd">Jelly Dash</h3>
+        <p style="padding:0 14px 12px; font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:28px; line-height:1.2; color:#fbf8fd">1st place, Multiplayer Game Jam 2025</p>
+      </div>
+    </div>
+    <div style="display:grid; gap:20px; grid-template-columns:1fr">
+      <div style="display:flex; flex-direction:column; gap:8px; padding:22px 32px; background:#160c2e; border-left:12px solid #fd3971; box-shadow:10px 10px 0 #fd3971">
+        <p style="font-family:Oxanium, Arial, sans-serif; font-size:30px; font-weight:800; line-height:1.1; color:#19c8f5">NOW: PACHA GAMES · SOLO DEV</p>
+        <h3 style="font-family:Oxanium, Arial, sans-serif; font-size:56px; font-weight:800; font-style:italic; line-height:1.05; color:#fbf8fd">3-MONTH <span style="color:#fd3971">VERTICAL SLICE</span></h3>
+        <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; font-weight:600; line-height:1.22; color:#fbf8fd">Solo, with AI tools as a multiplier. Every design call is mine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  </div></div>
+  <figcaption><span class="num">08</span><span class="note">Pacha Games is new, but I’m not. I worked on Holodrive, a multiplayer shooter on Steam that reached five hundred thousand monthly players on the Unity Web Player in Chrome. I worked on mobile games with Supersonic and CrazyLabs. Last year I won a multiplayer game jam with Jelly Dash. This year I opened Pacha Games, solo, to build Rift Jumpers. I use AI tools as a multiplier, never as a replacement: every design call is mine, today’s art is placeholder I direct, and that’s how I got a vertical slice in three months.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-9">
+  <div class="frame"><div class="stage">
+<section id="roadmap" data-transition="fade" style="background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">THE ROADMAP</h2>
+  <div id="panel" style="position:absolute; top:204px; left:112px; width:800px; display:grid; gap:20px; row-gap:12px; grid-template-columns:240px 1fr; padding:24px 28px; background:#160c2e; border:3px solid #fd3971">
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:32px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">CONTENT</p>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#fbf8fd">2 worlds, 2 bosses, 6 heroes (WIP)</p>
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:32px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">PLATFORM</p>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#fbf8fd">Cross-platform</p>
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:32px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">BUILT</p>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#fbf8fd">3 months</p>
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:32px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">NEXT</p>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#fbf8fd">Content + marketing push</p>
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:32px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">COMMUNITY</p>
+    <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#fbf8fd">Playtests, built with players</p>
+  </div>
+  <img src="assets/11d3c98e8736196ecb84bdb05954514a.jpg" alt="Rift Jumpers lobby: Yoru, Brute and Pixie lined up next to the party list and the Play button" style="position:absolute; top:204px; left:1028px; width:780px; height:471px; border:4px solid #19c8f5; box-shadow:10px 10px 0 #160c2e">
+  <p style="position:absolute; top:716px; left:547px; width:220px; height:80px; padding:10px 8px; font-family:Oxanium, Arial, sans-serif; font-size:26px; font-weight:800; line-height:1.15; text-align:center; white-space:nowrap; color:#160c2e; background:#fbf8fd">NOW<br>PLAYABLE</p>
+  <div style="position:absolute; top:796px; left:655px; width:4px; height:128px; display:flex; flex-direction:column; background:#fbf8fd">
+  </div>
+  <p style="position:absolute; top:716px; left:1080px; width:220px; height:80px; padding:10px 8px; font-family:Oxanium, Arial, sans-serif; font-size:26px; font-weight:800; line-height:1.15; text-align:center; white-space:nowrap; color:#160c2e; background:#19c8f5">TARGET<br>NEXT FEST</p>
+  <div style="position:absolute; top:796px; left:1296px; width:4px; height:128px; display:flex; flex-direction:column; background:#19c8f5">
+  </div>
+  <div style="position:absolute; top:820px; left:112px; width:543px; height:104px; display:flex; flex-direction:column; background:#5b3f8c">
+  </div>
+  <div style="position:absolute; top:820px; left:659px; width:741px; height:104px; display:flex; flex-direction:column; background:#fd3971">
+  </div>
+  <div style="position:absolute; top:820px; left:1404px; width:404px; height:104px; display:flex; flex-direction:column; background:#19c8f5">
+  </div>
+  <p style="position:absolute; top:848px; left:136px; width:500px; font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; font-style:italic; line-height:1.2; white-space:nowrap; color:#fbf8fd">VERTICAL SLICE</p>
+  <div style="position:absolute; top:834px; left:684px; width:700px; display:flex; flex-direction:row; gap:22px; align-items:start">
+    <div style="display:flex; flex-direction:column; gap:2px">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:38px; font-weight:800; font-style:italic; line-height:1.15; white-space:nowrap; color:#fbf8fd">CONTENT</p>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:26px; font-weight:700; line-height:1.15; white-space:nowrap; color:#fbf8fd">BOSSES · WORLDS · GUNS</p>
+    </div>
+    <p style="font-family:Oxanium, Arial, sans-serif; font-size:38px; font-weight:800; line-height:1.15; white-space:nowrap; color:#fbf8fd">+</p>
+    <div style="display:flex; flex-direction:column; gap:2px">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:38px; font-weight:800; font-style:italic; line-height:1.15; white-space:nowrap; color:#fbf8fd">FELLOWSHIP</p>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:26px; font-weight:700; line-height:1.15; white-space:nowrap; color:#fbf8fd">MARKETING · QA · ART</p>
+    </div>
+  </div>
+  <p style="position:absolute; top:848px; left:1428px; width:370px; font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; font-style:italic; line-height:1.2; white-space:nowrap; color:#160c2e">EARLY ACCESS</p>
+  <p style="position:absolute; top:938px; left:112px; width:240px; font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fbf8fd">JULY 2026</p>
+  <p style="position:absolute; top:938px; left:555px; width:200px; font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; text-align:center; white-space:nowrap; color:#fbf8fd">DEC 2026</p>
+  <p style="position:absolute; top:938px; left:1100px; width:200px; font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; text-align:right; white-space:nowrap; color:#fbf8fd">JUNE 2027</p>
+  <p style="position:absolute; top:938px; left:1404px; width:240px; font-family:Oxanium, Arial, sans-serif; font-size:28px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fbf8fd">JULY 2027</p>
+</section>
+  </div></div>
+  <figcaption><span class="num">09</span><span class="note">The vertical slice took three months: two worlds, two bosses and six heroes, constantly balanced, cross-platform ready, and playable today. Next is more content, more bosses and worlds, plus meta progression, while the Fellowship funds marketing, a community manager, QA, sound and the final art pass. The target is Steam Next Fest in June 2027 and Early Access in July 2027.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-10">
+  <div class="frame"><div class="stage">
+<section id="ask" data-transition="fade" style="background:#160c2e">
+  <img src="assets/83b79780b559ad7a8d5255106bf0971c.jpg" alt="" style="position:absolute; top:0; left:0; width:1920px; height:1080px">
+  <img src="assets/c363991fdafc1e526c3e2d9a8a3085e4.png" alt="" style="position:absolute; top:56px; left:88px; width:1040px; height:124px; object-fit:contain">
+  <h2 style="position:absolute; top:76px; left:164px; width:860px; font-family:Oxanium, Arial, sans-serif; font-size:60px; font-weight:800; font-style:italic; line-height:1.1; white-space:nowrap; color:#fbf8fd; text-shadow:4px 4px 0 #160c2e">THE ASK</h2>
+  <img src="assets/29150ac678ea4dfb73ffa5699260becd.png" alt="Yoru with a floating sniper rifle" style="position:absolute; top:190px; left:1140px; width:500px; height:570px; object-fit:contain">
+  <img src="assets/28602843f902462d19e7af23042ac873.png" alt="Brute aiming a heavy shotgun" style="position:absolute; top:500px; left:1180px; width:690px; height:560px; object-fit:contain">
+  <div style="position:absolute; top:208px; left:112px; width:1000px; display:flex; flex-direction:column; gap:26px">
+    <div style="display:flex; flex-direction:column; gap:8px">
+      <h3 style="padding:12px 24px; font-family:Oxanium, Arial, sans-serif; font-size:48px; font-weight:800; font-style:italic; line-height:1.1; color:#fbf8fd; background:#fd3971; box-shadow:8px 8px 0 #160c2e; text-shadow:3px 3px 0 #160c2e">FELLOWSHIP: $50K</h3>
+      <p style="padding:8px 24px; font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; line-height:1.22; color:#fbf8fd; background:#160c2e">Self-funded today. The grant takes it to launch:<br>Next Fest June 2027 → Early Access July 2027</p>
+    </div>
+    <div style="display:grid; grid-template-columns:150px 1fr; column-gap:24px; row-gap:10px; padding:24px 28px; background:#160c2e; border:3px solid #fd3971">
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">$30K</p>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.4; color:#fbf8fd">Marketing + community manager</p>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">$10K</p>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.4; color:#fbf8fd">QA + test devices</p>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">$5K</p>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.4; color:#fbf8fd">Sound</p>
+      <p style="font-family:Oxanium, Arial, sans-serif; font-size:40px; font-weight:800; line-height:1.2; white-space:nowrap; color:#fd3971">$5K</p>
+      <p style="font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.4; color:#fbf8fd">Final art pass</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px">
+      <h3 style="padding:12px 24px; font-family:Oxanium, Arial, sans-serif; font-size:48px; font-weight:800; font-style:italic; line-height:1.1; color:#fbf8fd; background:#fd3971; box-shadow:8px 8px 0 #160c2e; text-shadow:3px 3px 0 #160c2e">UNITY SUPPORT</h3>
+      <p style="padding:8px 24px; font-family:'Barlow Semi Condensed', Arial, sans-serif; font-size:32px; line-height:1.22; color:#fbf8fd; background:#160c2e">Performance and porting help, publisher intros, showcases</p>
+    </div>
+  </div>
+</section>
+  </div></div>
+  <figcaption><span class="num">10</span><span class="note">Rift Jumpers is self-funded today, and it ships either way. The fifty thousand dollars goes where one developer can’t: thirty thousand to marketing and a community manager, to turn the demo and the co-op chaos into wishlists before Steam Next Fest in June 2027; ten thousand to QA and test devices; five thousand to sound; and five thousand to a final art pass. From Unity, what helps most is performance and porting expertise, publisher introductions and a spot in the showcases.</span></figcaption>
+</figure>
+<figure class="slide-fig" id="slide-11">
+  <div class="frame"><div class="stage">
+<section id="contact" style="background:#11092E;color:#FBF8FD;font-family:'Barlow Semi Condensed', Arial, sans-serif;display:flex;flex-direction:column">
+<img src="assets/10a006298967c06760ed79062c7ed367.png" alt="Silhouettes of Pixie, Max and Brute facing a giant boss behind a shattered pink Rift crystal" style="position:absolute;left:0px;top:0px;width:1920px;height:780px;object-fit:cover;object-position:95% center">
+<div style="position:absolute;left:0px;top:680px;width:1920px;height:101px;background:linear-gradient(to bottom, rgba(17,9,46,0), #11092E)"></div>
+<img src="assets/3fa6aee6fe5a274ca56527e29695cbad.svg" alt="Rift Jumpers" style="position:absolute;left:112px;top:852px;width:380px;height:137px;object-fit:contain">
+<h2 style="position:absolute;left:492px;top:810px;width:936px;font-family:'Oxanium', Arial, sans-serif;font-size:50px;font-weight:800;font-style:italic;line-height:1.1;text-align:center;color:#FBF8FD;white-space:nowrap">Happy to play a run with you.</h2>
+<p style="position:absolute;left:492px;top:880px;width:936px;font-family:'Oxanium', Arial, sans-serif;font-size:32px;font-weight:700;line-height:1.3;text-align:center;color:#FBF8FD;white-space:nowrap">Vinicius Pacha  ·  <a href="mailto:vini@pachagames.com" style="color:#FD3971;text-decoration:none">vini@pachagames.com</a></p>
+<p style="position:absolute;left:492px;top:946px;width:936px;font-family:'Oxanium', Arial, sans-serif;font-size:32px;font-weight:800;line-height:1.3;text-align:center;color:#19C8F5;white-space:nowrap"><a href="https://store.steampowered.com/app/5545250/?utm_source=pachagames&amp;utm_medium=unityfellowship" target="_blank" rel="noopener" data-umami-event="Steam wishlist" data-umami-event-page="unityfellowship-deck" style="color:#19C8F5;text-decoration:none">WISHLIST ON STEAM</a>  ·  <a href="https://discord.gg/mqyF4EJKrA" target="_blank" rel="noopener" data-umami-event="Discord click" data-umami-event-page="unityfellowship-deck" style="color:#19C8F5;text-decoration:none">JOIN THE DISCORD</a></p>
+<img src="assets/b7c37445243e7fc8cdbd798176626dd8.png" alt="Pacha Games logo" style="position:absolute;left:1648px;top:819px;width:160px;height:170px;object-fit:contain">
+</section>
+  </div></div>
+  <figcaption><span class="num">11</span><span class="note">What happens when the map matters, and your friends are right there with you? Wishlist Rift Jumpers on Steam, join the Discord, or write to me at vini@pachagames.com. I’d love to play a run with you.</span></figcaption>
+</figure>
+  </div>
+  <footer>Vinicius Pacha · Pacha Games · <a href="mailto:vini@pachagames.com">vini@pachagames.com</a></footer>
+</main>
+<script>
+// Scale each fixed 1920x1080 slide to its frame.
+const frames = [...document.querySelectorAll('.frame')];
+const fit = () => frames.forEach(f => { f.firstElementChild.style.transform = `scale(${f.clientWidth / 1920})`; });
+new ResizeObserver(fit).observe(document.querySelector('.deck'));
+fit();
+// Loops only play while on screen.
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .2 });
+document.querySelectorAll('video.loop').forEach(v => io.observe(v));
+const tr = document.querySelector('video.trailer');
+if (tr) tr.addEventListener('play', () => { if (window.umami) umami.track('Trailer play', { page: 'unityfellowship' }); }, { once: true });
+</script>
+</body>
+</html>
