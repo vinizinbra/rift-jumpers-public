@@ -55,6 +55,8 @@ footer a{color:var(--cyan)}
 .stage section div{position:relative}
 .stage section img,.stage section video{display:block}
 .stage section a{color:inherit}
+.print-only{display:none}
+.watch{position:absolute;right:64px;top:64px;padding:18px 28px;font:800 italic 40px/1 var(--display);color:var(--ink);background:var(--pink);box-shadow:8px 8px 0 #160c2e;text-shadow:3px 3px 0 #160c2e}
 @media print{
   @page{size:1920px 1080px;margin:0}
   html,body{background:#160c2e}
@@ -64,6 +66,8 @@ footer a{color:var(--cyan)}
   .slide-fig{break-after:page;width:1920px;height:1080px}
   .frame{width:1920px;height:1080px;aspect-ratio:auto;box-shadow:none}
   .stage{transform:none!important}
+  video.trailer{display:none!important}
+  .print-only{display:block}
 }
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="ec12085d-d64f-4396-bc3d-f3ccdd5e73f3"></script>
@@ -138,7 +142,7 @@ footer a{color:var(--cyan)}
 <figure class="slide-fig" id="slide-3">
   <div class="frame"><div class="stage">
 <section id="clip" data-transition="fade" style="background:#160C2E;color:#FBF8FD;font-family:'Barlow Semi Condensed', Arial, sans-serif;display:flex;flex-direction:column">
-<video class="trailer" controls playsinline preload="none" poster="assets/bb9ba6cd0f6af0593d3a5a460e3151e9.jpg" aria-label="Rift Jumpers pitch trailer: 4-player co-op gameplay across the worlds" style="position:absolute;left:0px;top:0px;width:1920px;height:1080px;object-fit:cover"><source src="assets/cc788948a3dd1ea8ef747b257d353596.mp4" type="video/mp4"></video>
+<video class="trailer" controls playsinline preload="none" poster="assets/bb9ba6cd0f6af0593d3a5a460e3151e9.jpg" aria-label="Rift Jumpers pitch trailer: 4-player co-op gameplay across the worlds" style="position:absolute;left:0px;top:0px;width:1920px;height:1080px;object-fit:cover"><source src="assets/cc788948a3dd1ea8ef747b257d353596.mp4" type="video/mp4"></video><a class="print-only" href="https://www.youtube.com/watch?v=xFTS9UhVcOY" style="position:absolute;left:0;top:0;width:1920px;height:1080px"><img src="assets/bb9ba6cd0f6af0593d3a5a460e3151e9.jpg" alt="Rift Jumpers pitch trailer: 4-player co-op gameplay across the worlds" style="width:1920px;height:1080px;object-fit:cover"><span class="watch">&#9654; WATCH THE TRAILER ON YOUTUBE</span></a>
 </section>
   </div></div>
   
