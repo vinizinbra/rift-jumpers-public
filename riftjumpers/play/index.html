@@ -76,7 +76,7 @@ main{flex:1;min-height:0;display:grid;place-items:center;padding:0 max(0px,env(s
 <script>
 // The itch embed URL is AES-GCM encrypted with a key derived (PBKDF2) from the playtest password,
 // so it never appears in this page's source. Change the password by re-encrypting LOCK.
-var LOCK = {"s":"yx4rorMXxtaJiZJVjiC0pQ==","i":"6NsJ2rqaRM6zQnkL","c":"MHMOtUE2xNto0Ql6iSFk/bl5cnkZkBYPgF8oSh3ERg4T4pvUiiQaxN9j+24he1bFDazbwX/PhzRHcxnUi/W9aNR1F0XgAP5LPRcyK1qC5r8e6PAoPZE8YbwjaIvcptHQ5ab3j2M="};
+var LOCK = {"s":"3PX4wdJIIm3R+P7GasSSxA==","i":"ZVed6Z6lQgYh5SD5","c":"nVaE6ZnKb7LU7j9cJGpa63uVGOJajKwO6UfiMtSArWW5/n027urc0odezm41sQtZqrhcIN3xjrflt5g14cIVevNyoCRNm1dZ1ipfwY4KRscXXt/9Cur1BXf540XiWq7CjzTHlA=="};
 var stage = document.getElementById("stage"), gate = document.getElementById("gate"), fs = document.getElementById("fs");
 var form = document.getElementById("unlock"), pw = document.getElementById("pw"), err = document.getElementById("err");
 function b64(s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); }
