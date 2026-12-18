@@ -80,12 +80,21 @@ var LOCK = {"s":"3PX4wdJIIm3R+P7GasSSxA==","i":"ZVed6Z6lQgYh5SD5","c":"nVaE6ZnKb
 var stage = document.getElementById("stage"), gate = document.getElementById("gate"), fs = document.getElementById("fs");
 var form = document.getElementById("unlock"), pw = document.getElementById("pw"), err = document.getElementById("err");
 function b64(s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); }
+// The encrypted link is fetched fresh on every visit (lock.json, never the browser's saved copy), so when the
+// itch link changes everyone gets the new one at once. The copy inside this page is only a fallback.
+var lockReady = fetch("lock.json?t=" + Date.now(), { cache: "no-store" })
+  .then(function (r) { return r.ok ? r.json() : LOCK; })
+  .then(function (L) { return L && L.s && L.i && L.c ? L : LOCK; })
+  .catch(function () { return LOCK; });
 function unlock(password) {
-  var enc = new TextEncoder();
-  return crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]).then(function (base) {
-    return crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(LOCK.s), iterations: 250000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+  var enc = new TextEncoder(), L;
+  return lockReady.then(function (lock) {
+    L = lock;
+    return crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
+  }).then(function (base) {
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(L.s), iterations: 250000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
   }).then(function (key) {
-    return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(LOCK.i) }, key, b64(LOCK.c));
+    return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(L.i) }, key, b64(L.c));
   }).then(function (buf) { return new TextDecoder().decode(buf); });
 }
 function start(url) {
